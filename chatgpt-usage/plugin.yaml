@@ -1,0 +1,7 @@
+name: chatgpt-usage
+label: ChatGPT Usage
+version: 0.1.0
+description: Five-hour and weekly Codex subscription usage percentages.
+kind: general
+api: plugin_api.py
+enabled: true

@@ -1,0 +1,7 @@
+name: nous-credits
+label: Nous Credits
+version: 0.1.0
+description: Statusbar chip showing remaining Nous Portal credits via /api/oauth/account.
+kind: general
+api: plugin_api.py
+enabled: true

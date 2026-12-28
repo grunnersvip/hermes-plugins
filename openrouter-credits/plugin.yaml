@@ -1,0 +1,7 @@
+name: openrouter-credits
+label: OpenRouter Credits
+version: 0.1.0
+description: Statusbar chip showing remaining OpenRouter credits from openrouter.ai/api/v1/credits.
+kind: general
+api: plugin_api.py
+enabled: true
